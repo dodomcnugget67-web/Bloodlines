@@ -1,0 +1,42 @@
+name: Bloodlines
+version: 1.0.0
+main: de.bloodlines.Bloodlines
+api-version: "1.21"
+description: Familien, Altersstufen, Wiedergeburt, Heirat, Konkubinen und Bastarde.
+commands:
+  family:
+    description: Infos zu deiner Familie
+    usage: /family [info|list|me|rename <name>|color <farbe>]
+    aliases: [familie]
+  marriage:
+    description: Heiraten
+    usage: /marriage <spieler|accept|deny|divorce|info>
+    aliases: [heirat]
+  consort:
+    description: Konkubinen / Nebenpartner
+    usage: /consort <spieler|accept|deny|remove <spieler>|list>
+    aliases: [konkubine]
+  child:
+    description: Ein Kind zeugen
+    usage: /child <spieler|accept|deny>
+    aliases: [kind]
+  age:
+    description: Zeigt deine Lebensstufe
+    usage: /age
+    aliases: [alter]
+  fc:
+    description: Familienchat
+    usage: /fc [nachricht]
+    aliases: [familychat]
+  bloodlines:
+    description: Admin-Befehle
+    usage: /bloodlines <reload|save|info|setstage|revive|setfamily>
+    permission: bloodlines.admin
+    aliases: [bl]
+permissions:
+  bloodlines.admin:
+    description: Admin-Befehle
+    default: op
+  bloodlines.bypass:
+    description: Kein Tod-Bann, keine Wiedergeburt
+    default: false

@@ -1,0 +1,120 @@
+# ===== Bloodlines =====
+# Nach Änderungen: /bloodlines reload
+
+family:
+  # Maximale Spieleranzahl pro Familie (Ziel: 4-5)
+  max-size: 5
+  # Namenspool für automatisch erstellte Familien
+  names:
+    - Ironheart
+    - Blackwood
+    - Stormborn
+    - Ravenscar
+    - Wolfsbane
+    - Dragonstone
+    - Silverbrook
+    - Nightingale
+    - Hartwell
+    - Ashford
+    - Greystone
+    - Thornfield
+    - Winterbourne
+    - Goldleaf
+    - Redwater
+    - Highmoor
+    - Oakenshield
+    - Frostmere
+    - Stonewall
+    - Brightwater
+    - Darkmoor
+    - Eaglecrest
+    - Hollowbrook
+    - Kingsley
+    - Lionsgate
+    - Blackthorn
+    - Whitmore
+    - Crowhurst
+    - Fairwind
+    - Ironwood
+    - Stormvale
+    - Ravenwood
+    - Duskwood
+    - Emberfall
+    - Moonshadow
+    - Sunspear
+    - Swiftwater
+    - Bloodworth
+    - Brightblade
+    - Cinderfell
+    - Dawnbreaker
+    - Foxglove
+    - Grimshaw
+    - Harrowgate
+    - Ironside
+    - Lockwood
+    - Mistral
+    - Northcott
+    - Oakheart
+    - Pendragon
+    - Quicksilver
+    - Rosewood
+    - Shadowmere
+    - Thornwall
+    - Underhill
+    - Valemont
+    - Wyvernrock
+    - Yarrow
+    - Ashenvale
+    - Briarwood
+    - Copperfield
+    - Deepwater
+    - Elderwood
+
+# Wie startet ein Spieler, der zum ersten Mal joint? ADULT oder BABY
+first-join-stage: ADULT
+
+# Lebensstufen. until-hours = Spielzeit (Stunden) seit der Geburt, bis die nächste Stufe beginnt.
+# scale = Körpergröße (1.0 = normal), health = maximale Lebenspunkte (20 = 10 Herzen)
+# Erwachsene altern nicht mehr und sterben nie an Altersschwäche.
+stages:
+  baby:
+    until-hours: 2
+    scale: 0.35
+    health: 10
+  child:
+    until-hours: 8
+    scale: 0.55
+    health: 14
+  teen:
+    until-hours: 16
+    scale: 0.8
+    health: 18
+  adult:
+    scale: 1.0
+    health: 20
+
+death:
+  # Wie lange (Minuten) ein gestorbener Spieler gesperrt ist
+  ban-minutes: 240
+  # Verzögerung (Ticks) bis zum Kick nach dem Tod
+  kick-delay-ticks: 30
+  # Bei der Wiedergeburt möglichst nicht in die alte Familie
+  avoid-old-family: true
+
+marriage:
+  # Sekunden, bis eine Anfrage (Heirat/Konkubine/Kind) verfällt
+  request-timeout-seconds: 60
+
+consorts:
+  max-per-player: 3
+  # Ehepartner benachrichtigen, wenn eine Konkubine hinzukommt (nur wenn online)
+  notify-spouse: true
+
+children:
+  # Wartezeit (Stunden) zwischen zwei Kinderwünschen pro Spieler
+  cooldown-hours: 24
+  # Ein "unterwegs befindliches" Kind verfällt nach X Stunden, wenn niemand wiedergeboren wird
+  pending-expire-hours: 72
+
+# Kennzeichnung für uneheliche Kinder (Kinder mit Konkubinen)
+bastard-tag: "Bastard"
